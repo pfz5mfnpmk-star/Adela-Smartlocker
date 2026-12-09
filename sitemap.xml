@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://private.adela.com.vn/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
+      <image:title>ADELA Private Locker trong kiến trúc sân vườn biệt thự hiện đại</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-private-locker-biet-thu.webp</image:loc>
       <image:title>ADELA Private Locker – Tủ thông minh cá nhân 360 lít tại biệt thự</image:title>
@@ -13,6 +17,18 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-mailbox-locker-can-ho.webp</image:loc>
       <image:title>ADELA Mailbox Locker – Tủ giao nhận thư tín và bưu phẩm thông minh</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-nhan-hang-dem.webp</image:loc>
+      <image:title>Mở tủ ADELA Private Locker bằng mã QR ban đêm không cần chờ shipper</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-noi-that-tu.webp</image:loc>
+      <image:title>Không gian nội thất tủ thông minh ADELA với thanh treo đồ giặt ủi và khoang bưu kiện</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-mailbox-can-ho-kien-truc.webp</image:loc>
+      <image:title>ADELA Mailbox Locker gắn tường gọn gàng tại sảnh căn hộ và văn phòng</image:title>
     </image:image>
   </url>
 </urlset>
