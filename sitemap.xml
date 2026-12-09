@@ -31,4 +31,44 @@
       <image:title>ADELA Mailbox Locker gắn tường gọn gàng tại sảnh căn hộ và văn phòng</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://private.adela.com.vn/tu-van-chon-tu</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/tu-thong-minh-ca-nhan-biet-thu</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
+      <image:title>Tủ thông minh cá nhân cho biệt thự và nhà phố ADELA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/so-sanh-private-locker-mailbox-locker</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/huong-dan-lap-dat-tu-thong-minh</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/gioi-thieu</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/chinh-sach-bao-mat</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

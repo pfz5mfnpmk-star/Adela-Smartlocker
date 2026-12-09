@@ -1,0 +1,3 @@
+sku,name,preorder_price_vnd,height_cm,width_cm,depth_cm,capacity_liters,material,unlock_methods,power,warranty_months,target_property,delivery_window
+ADELA-PL-360,ADELA Private Locker,10700000,100,60,60,360,Thép sơn tĩnh điện ngoài trời,"QR Code; App; Khóa điện tử; Chìa cơ dự phòng",220V + WiFi,12,"Biệt thự; Nhà liền kề; Nhà phố",Q1/2027
+ADELA-ML-50,ADELA Mailbox Locker,5100000,50,50,25,62,Thép sơn tĩnh điện,"QR Code; Chìa cơ dự phòng; Tùy chọn đầu đọc QR",220V + WiFi,12,"Căn hộ chung cư; Văn phòng riêng; Trụ cổng",Q1/2027

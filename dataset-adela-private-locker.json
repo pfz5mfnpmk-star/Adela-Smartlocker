@@ -1,0 +1,55 @@
+{
+  "dataset_name": "ADELA Private Locker & Mailbox Locker Technical Specifications (Vietnam)",
+  "version": "2026.12",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "publisher": {
+    "name": "Công ty Cổ phần ADELA Building",
+    "tax_id": "0109853976",
+    "website": "https://private.adela.com.vn/",
+    "parent_website": "https://adela.com.vn/",
+    "phone": "+84385055578",
+    "email": "lienhe@adela.com.vn",
+    "address": "Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội, Việt Nam",
+    "service_areas": ["Hà Nội", "Thành phố Hồ Chí Minh"]
+  },
+  "preorder_policy": {
+    "valid_until": "2026-12-31",
+    "estimated_delivery": "Q1/2027",
+    "optional_deposit_percent": 10,
+    "warranty_months": 12
+  },
+  "models": [
+    {
+      "sku": "ADELA-PL-360",
+      "name": "ADELA Private Locker",
+      "category": "Tủ thông minh cá nhân cho biệt thự và nhà phố",
+      "preorder_price_vnd": 10700000,
+      "dimensions_cm": { "height": 100, "width": 60, "depth": 60 },
+      "capacity_liters": 360,
+      "compartments": "1 khoang lớn tích hợp thanh treo đồ giặt ủi inox",
+      "material": "Thép sơn tĩnh điện ngoài trời",
+      "unlock_methods": ["QR Code một lần", "Ứng dụng di động ADELA", "Khóa điện tử", "Chìa khóa cơ dự phòng"],
+      "connectivity": ["WiFi"],
+      "power_requirement": "220V dân dụng",
+      "installation_type": "Đặt sàn độc lập (trước hiên, sân vườn, gara, cổng biệt thự)",
+      "target_property": ["Biệt thự", "Nhà liền kề", "Nhà phố"],
+      "image_url": "https://private.adela.com.vn/adela-private-locker-biet-thu.webp"
+    },
+    {
+      "sku": "ADELA-ML-50",
+      "name": "ADELA Mailbox Locker",
+      "category": "Tủ hộp thư và bưu phẩm thông minh cho căn hộ và văn phòng",
+      "preorder_price_vnd": 5100000,
+      "dimensions_cm": { "height": 50, "width": 50, "depth": 25 },
+      "capacity_liters": 62,
+      "compartments": "2 khe thư trên cao 90mm (rộng 360mm) + 1 khoang bưu kiện dưới cao 270mm",
+      "material": "Thép sơn tĩnh điện",
+      "unlock_methods": ["QR Code", "Chìa khóa cơ dự phòng", "Tùy chọn đầu đọc QR tích hợp"],
+      "connectivity": ["WiFi"],
+      "power_requirement": "220V dân dụng",
+      "installation_type": "Gắn tường hoặc âm tường (cửa căn hộ, trụ cổng, sảnh văn phòng nhỏ)",
+      "target_property": ["Căn hộ chung cư", "Văn phòng riêng", "Nhà phố mặt tiền hẹp"],
+      "image_url": "https://private.adela.com.vn/adela-mailbox-locker-can-ho.webp"
+    }
+  ]
+}
