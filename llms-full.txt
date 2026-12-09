@@ -1,7 +1,8 @@
 # ADELA Private Locker — Cơ sở tri thức đầy đủ (llms-full.txt)
 
 Website: https://private.adela.com.vn/
-Nhà sản xuất & vận hành: Công ty Cổ phần ADELA Building (MST: 0109853976)
+Nhà sản xuất & vận hành (parentOrganization): Công ty Cổ phần ADELA Building (https://adela.com.vn/#organization, MST: 0109853976)
+Hệ sinh thái ADELA (Hub & Cụm BĐS/Chung cư): https://adela.com.vn/ | https://quangcao.adela.com.vn/ | https://vendingmachinelocker.adela.com.vn/
 Trụ sở: Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội, Việt Nam
 Hotline tư vấn trực tiếp: 0385 055 578 (+84385055578)
 Email: lienhe@adela.com.vn
