@@ -277,6 +277,15 @@
         var fit = document.getElementById('resFit');
         var specs = document.getElementById('resSpecs');
 
+        function renderSpecs(items) {
+          specs.textContent = '';
+          items.forEach(function (text) {
+            var li = document.createElement('li');
+            li.textContent = text;
+            specs.appendChild(li);
+          });
+        }
+
         if (rec === 'private') {
           badge.textContent = 'Đề xuất tối ưu cho biệt thự & nhà phố';
           model.textContent = 'ADELA Private Locker';
@@ -286,11 +295,12 @@
           } else {
             fit.textContent = 'Cảnh báo kích thước: Private Locker cần tối thiểu 100 × 60 × 60 cm. Với vị trí hiện tại (' + h + ' × ' + w + ' × ' + d + ' cm), hãy cân nhắc vị trí khác hoặc chuyển sang Mailbox Locker.';
           }
-          specs.innerHTML =
-            '<li>Kích thước phủ bì: Cao 100 × Rộng 60 × Sâu 60 cm (~360 lít)</li>' +
-            '<li>Tích hợp thanh treo inox cho áo vest, sơ mi giặt ủi &amp; kiện lớn</li>' +
-            '<li>Mở khóa: QR Code · App · Khóa điện tử · Chìa cơ dự phòng</li>' +
-            '<li>Hạ tầng cần có: Điện 220V + WiFi · Bảo hành 12 tháng</li>';
+          renderSpecs([
+            'Kích thước phủ bì: Cao 100 × Rộng 60 × Sâu 60 cm (~360 lít)',
+            'Tích hợp thanh treo inox cho áo vest, sơ mi giặt ủi & kiện lớn',
+            'Mở khóa: QR Code · App · Khóa điện tử · Chìa cơ dự phòng',
+            'Hạ tầng cần có: Điện 220V + WiFi · Bảo hành 12 tháng'
+          ]);
         } else {
           badge.textContent = 'Đề xuất gọn gàng cho căn hộ & trụ cổng';
           model.textContent = 'ADELA Mailbox Locker';
@@ -300,11 +310,12 @@
           } else {
             fit.textContent = 'Cảnh báo kích thước: Mailbox Locker cần tối thiểu 50 × 50 × 25 cm. Hãy gọi 0385 055 578 để kỹ thuật ADELA khảo sát phương án gắn tường phù hợp.';
           }
-          specs.innerHTML =
-            '<li>Kích thước phủ bì: Cao 50 × Rộng 50 × Sâu 25 cm (gắn/âm tường)</li>' +
-            '<li>Cấu trúc: 2 khe thư 90 mm (rộng 360 mm) + 1 khoang bưu kiện 270 mm</li>' +
-            '<li>Mở khóa: Mã QR · Chìa cơ dự phòng (tùy chọn đầu đọc QR tích hợp)</li>' +
-            '<li>Hạ tầng cần có: Điện 220V + WiFi · Bảo hành 12 tháng</li>';
+          renderSpecs([
+            'Kích thước phủ bì: Cao 50 × Rộng 50 × Sâu 25 cm (gắn/âm tường)',
+            'Cấu trúc: 2 khe thư 90 mm (rộng 360 mm) + 1 khoang bưu kiện 270 mm',
+            'Mở khóa: Mã QR · Chìa cơ dự phòng (tùy chọn đầu đọc QR tích hợp)',
+            'Hạ tầng cần có: Điện 220V + WiFi · Bảo hành 12 tháng'
+          ]);
         }
       }
 

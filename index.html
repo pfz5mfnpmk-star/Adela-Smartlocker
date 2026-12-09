@@ -1902,6 +1902,7 @@
           <p class="form-sub">Kỹ thuật viên ADELA sẽ liên hệ xác nhận trong vòng 2 giờ làm việc.</p>
 
           <form id="preorderForm" action="https://formspree.io/f/xojoljzg" method="POST" novalidate>
+            <input type="text" name="_gotcha" id="fGotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;">
             <div class="model-picker" role="radiogroup" aria-label="Chọn dòng tủ">
               <div class="model-opt">
                 <input type="radio" id="prodPrivate" name="product" value="private" checked>
@@ -1929,28 +1930,28 @@
             <div class="field-row">
               <div class="field">
                 <label for="fName">Họ và tên *</label>
-                <input type="text" id="fName" name="name" required autocomplete="name" placeholder="Nguyễn Minh Quân">
+                <input type="text" id="fName" name="name" required maxlength="80" autocomplete="name" placeholder="Nguyễn Minh Quân">
               </div>
               <div class="field">
                 <label for="fPhone">Số điện thoại *</label>
-                <input type="tel" id="fPhone" name="phone" required autocomplete="tel" placeholder="09xx xxx xxx">
+                <input type="tel" id="fPhone" name="phone" required maxlength="20" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx">
               </div>
             </div>
 
             <div class="field-row">
               <div class="field">
                 <label for="fEmail">Email</label>
-                <input type="email" id="fEmail" name="email" autocomplete="email" placeholder="ten@email.com">
+                <input type="email" id="fEmail" name="email" maxlength="120" autocomplete="email" placeholder="ten@email.com">
               </div>
               <div class="field">
                 <label for="fAddress">Khu vực lắp đặt</label>
-                <input type="text" id="fAddress" name="address" autocomplete="street-address" placeholder="Hà Nội / TP. Hồ Chí Minh">
+                <input type="text" id="fAddress" name="address" maxlength="180" autocomplete="street-address" placeholder="Hà Nội / TP. Hồ Chí Minh">
               </div>
             </div>
 
             <div class="field">
               <label for="fNote">Ghi chú vị trí (tùy chọn)</label>
-              <textarea id="fNote" name="note" placeholder="Ví dụ: Lắp trước hiên biệt thự, cần khảo sát nguồn điện..."></textarea>
+              <textarea id="fNote" name="note" maxlength="500" placeholder="Ví dụ: Lắp trước hiên biệt thự, cần khảo sát nguồn điện..."></textarea>
             </div>
 
             <button type="submit" class="btn btn-forest form-submit" id="submitBtn">Gửi đăng ký giữ ưu đãi</button>
@@ -2022,7 +2023,7 @@
         <div class="footer-brand">
           <img src="adela-logo.webp" alt="ADELA" width="260" height="71" loading="lazy">
           <p><strong>Công ty Cổ phần ADELA Building</strong> · MST: 0109853976<br>Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội</p>
-          <p style="margin-top:10px; font-size:12.5px;">Giải pháp thuộc <a href="https://adela.com.vn/" rel="noopener" style="color:var(--espresso); font-weight:500; text-decoration:underline; text-underline-offset:3px;">hệ sinh thái ADELA</a> · Cụm BĐS &amp; Chung cư: <a href="https://quangcao.adela.com.vn/" rel="noopener" style="text-decoration:underline; text-underline-offset:3px;">Quảng cáo Smart Locker</a> · <a href="https://vendingmachinelocker.adela.com.vn/" rel="noopener" style="text-decoration:underline; text-underline-offset:3px;">Tủ bán hàng tự động</a></p>
+          <p style="margin-top:10px; font-size:12.5px;">Giải pháp thuộc <a href="https://adela.com.vn/" rel="noopener noreferrer" style="color:var(--espresso); font-weight:500; text-decoration:underline; text-underline-offset:3px;">hệ sinh thái ADELA</a> · Cụm BĐS &amp; Chung cư: <a href="https://quangcao.adela.com.vn/" rel="noopener noreferrer" style="text-decoration:underline; text-underline-offset:3px;">Quảng cáo Smart Locker</a> · <a href="https://vendingmachinelocker.adela.com.vn/" rel="noopener noreferrer" style="text-decoration:underline; text-underline-offset:3px;">Tủ bán hàng tự động</a></p>
         </div>
 
         <div class="footer-contact">
@@ -2108,10 +2109,14 @@
         });
       });
 
-      // 4. Formspree JSON submission
+      // 4. Formspree JSON submission (hardened: honeypot, validation, 25s cooldown)
       var form = document.getElementById('preorderForm');
       var submitBtn = document.getElementById('submitBtn');
       var formStatus = document.getElementById('formStatus');
+      var COOLDOWN_MS = 25000;
+      var COOLDOWN_KEY = 'adela_pl_last_submit';
+      var lastSubmitTs = 0;
+      try { lastSubmitTs = parseInt(localStorage.getItem(COOLDOWN_KEY) || '0', 10) || 0; } catch (err) {}
 
       function setStatus(type, msg) {
         formStatus.className = 'form-status ' + (type === 'success' ? 'is-success' : 'is-error');
@@ -2121,16 +2126,42 @@
       if (form) {
         form.addEventListener('submit', function (e) {
           e.preventDefault();
-          var name = (document.getElementById('fName').value || '').trim();
-          var phone = (document.getElementById('fPhone').value || '').trim();
-          var email = (document.getElementById('fEmail').value || '').trim();
-          var address = (document.getElementById('fAddress').value || '').trim();
-          var note = (document.getElementById('fNote').value || '').trim();
-          var selected = form.querySelector('input[name="product"]:checked');
-          var product = selected ? selected.value : 'private';
+          var honeypot = (document.getElementById('fGotcha').value || '').trim();
+          if (honeypot) {
+            setStatus('success', 'Đã ghi nhận đăng ký đặt trước.');
+            form.reset();
+            return;
+          }
 
-          if (!name || !phone) {
+          var now = Date.now();
+          if (now - lastSubmitTs < COOLDOWN_MS) {
+            var waitSec = Math.ceil((COOLDOWN_MS - (now - lastSubmitTs)) / 1000);
+            setStatus('error', 'Vui lòng chờ ' + waitSec + ' giây trước khi gửi lại đăng ký.');
+            return;
+          }
+
+          var name = (document.getElementById('fName').value || '').trim().slice(0, 80);
+          var phoneRaw = (document.getElementById('fPhone').value || '').trim().slice(0, 20);
+          var phoneDigits = phoneRaw.replace(/[\s\-\.\(\)]+/g, '');
+          var email = (document.getElementById('fEmail').value || '').trim().slice(0, 120);
+          var address = (document.getElementById('fAddress').value || '').trim().slice(0, 180);
+          var note = (document.getElementById('fNote').value || '').trim().slice(0, 500);
+          var selected = form.querySelector('input[name="product"]:checked');
+          var rawProd = selected ? selected.value : 'private';
+          var product = (rawProd === 'private' || rawProd === 'mailbox' || rawProd === 'both') ? rawProd : 'private';
+
+          if (name.length < 2 || !phoneRaw) {
             setStatus('error', 'Vui lòng nhập họ tên và số điện thoại để ADELA liên hệ tư vấn.');
+            return;
+          }
+
+          if (!/^(\+?84|0)[1-9]\d{8,9}$/.test(phoneDigits)) {
+            setStatus('error', 'Số điện thoại chưa đúng định dạng Việt Nam (VD: 09xx xxx xxx).');
+            return;
+          }
+
+          if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            setStatus('error', 'Địa chỉ email chưa đúng định dạng, vui lòng kiểm tra lại.');
             return;
           }
 
@@ -2146,7 +2177,7 @@
             },
             body: JSON.stringify({
               name: name,
-              phone: phone,
+              phone: phoneRaw,
               email: email,
               address: address,
               product: product,
@@ -2155,6 +2186,8 @@
           })
             .then(function (res) {
               if (!res.ok) throw new Error('HTTP ' + res.status);
+              lastSubmitTs = Date.now();
+              try { localStorage.setItem(COOLDOWN_KEY, String(lastSubmitTs)); } catch (err) {}
               if (typeof window.gtag === 'function') {
                 window.gtag('event', 'generate_lead', {
                   event_category: 'preorder',
@@ -2163,7 +2196,7 @@
                   currency: 'VND'
                 });
               }
-              setStatus('success', 'Đã ghi nhận đăng ký đặt trước. Đội ngũ ADELA sẽ liên hệ qua số ' + phone + ' trong vòng 2 giờ làm việc.');
+              setStatus('success', 'Đã ghi nhận đăng ký đặt trước. Đội ngũ ADELA sẽ liên hệ qua số ' + phoneRaw + ' trong vòng 2 giờ làm việc.');
               form.reset();
               var def = document.getElementById('prodPrivate');
               if (def) def.checked = true;
