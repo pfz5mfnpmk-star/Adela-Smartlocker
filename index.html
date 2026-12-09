@@ -35,6 +35,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
+  <!-- Google Analytics 4 (ADELA Private Locker — marketing@adela.com.vn) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9XP716KVBM');
+  </script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -2118,6 +2127,14 @@
           })
             .then(function (res) {
               if (!res.ok) throw new Error('HTTP ' + res.status);
+              if (typeof window.gtag === 'function') {
+                window.gtag('event', 'generate_lead', {
+                  event_category: 'preorder',
+                  event_label: product,
+                  value: product === 'mailbox' ? 5100000 : 10700000,
+                  currency: 'VND'
+                });
+              }
               setStatus('success', 'Đã ghi nhận đăng ký đặt trước. Đội ngũ ADELA sẽ liên hệ qua số ' + phone + ' trong vòng 2 giờ làm việc.');
               form.reset();
               var def = document.getElementById('prodPrivate');
@@ -2132,6 +2149,17 @@
             });
         });
       }
+      // 5. Track hotline click conversions in GA4
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'click_call', {
+              event_category: 'contact',
+              event_label: '0385055578'
+            });
+          }
+        });
+      });
     })();
   </script>
 </body>
