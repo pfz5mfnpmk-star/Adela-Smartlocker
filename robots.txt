@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Cho phep AI Search & Answer Engines (AEO) thu thap du lieu cong khai
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://private.adela.com.vn/sitemap.xml

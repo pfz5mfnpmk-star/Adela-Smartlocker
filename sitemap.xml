@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://private.adela.com.vn/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-locker-biet-thu.webp</image:loc>
+      <image:title>ADELA Private Locker – Tủ thông minh cá nhân 360 lít tại biệt thự</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-mailbox-locker-can-ho.webp</image:loc>
+      <image:title>ADELA Mailbox Locker – Tủ giao nhận thư tín và bưu phẩm thông minh</image:title>
+    </image:image>
+  </url>
+</urlset>
