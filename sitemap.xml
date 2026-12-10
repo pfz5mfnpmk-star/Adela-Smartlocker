@@ -73,8 +73,18 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/hop-nhan-hang-thong-minh-chong-trom-nha-pho</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-nhan-hang-dem.webp</image:loc>
+      <image:title>Hộp nhận hàng thông minh chống trộm ADELA cho nhà phố và shophouse</image:title>
+    </image:image>
   </url>
 </urlset>
