@@ -2100,7 +2100,7 @@
         });
       });
 
-      // 3. Auto-select product model from CTA buttons
+      // 3. Auto-select product model from CTA buttons & safe URL query prefill (plain text only)
       document.querySelectorAll('[data-select-model]').forEach(function (el) {
         el.addEventListener('click', function () {
           var val = el.getAttribute('data-select-model');
@@ -2108,6 +2108,25 @@
           if (radio) radio.checked = true;
         });
       });
+
+      try {
+        var initParams = new URLSearchParams(window.location.search);
+        var qModel = (initParams.get('model') || '').trim();
+        if (qModel === 'private' || qModel === 'mailbox' || qModel === 'both') {
+          var qRadio = document.querySelector('input[name="product"][value="' + qModel + '"]');
+          if (qRadio) qRadio.checked = true;
+        }
+        var qPrefill = (initParams.get('prefill') || '').replace(/[\x00-\x1F\x7F<>]/g, '').trim().slice(0, 450);
+        var noteEl = document.getElementById('fNote');
+        var statusEl = document.getElementById('formStatus');
+        if (qPrefill && noteEl) {
+          noteEl.value = qPrefill;
+          if (statusEl) {
+            statusEl.className = 'form-status is-success';
+            statusEl.textContent = 'Đã tự động điền sẵn cấu hình từ Công cụ chọn tủ — anh/chị chỉ cần nhập họ tên và SĐT.';
+          }
+        }
+      } catch (err) {}
 
       // 4. ADELA Lead Router Universal (Google Sheet primary + Formspree silent backup; hardened: honeypot, validation, 25s cooldown)
       var LEAD_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyJsQDEkFNWAv8dJ0w9N32gZQFxvUvu0MNRUdHjVmOm9TMtT2gossCTpCbWS98jZdB0-w/exec?site=private';
