@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -95,6 +95,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
       <image:title>So sánh hộp nhận hàng khóa cơ và tủ nhận hàng thông minh QR ADELA 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/tu-nhan-hang-ngoai-troi-chong-mua-nang-vat-lieu-2026</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
+      <image:title>Tủ nhận hàng thông minh ngoài trời chống mưa nắng chuẩn vật liệu ADELA 2026</image:title>
     </image:image>
   </url>
 </urlset>
