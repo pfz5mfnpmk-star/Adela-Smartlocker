@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -115,6 +115,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
       <image:title>Tủ nhận hàng thông minh cho khu đô thị thấp tầng và biệt thự ADELA 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/hom-thu-thong-minh-can-ho-van-phong-rieng-2026</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-mailbox-can-ho-kien-truc.webp</image:loc>
+      <image:title>Hòm thư thông minh ADELA Mailbox Locker cho căn hộ cao cấp và văn phòng riêng 2026</image:title>
     </image:image>
   </url>
 </urlset>
