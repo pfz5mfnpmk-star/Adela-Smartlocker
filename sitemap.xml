@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -135,6 +135,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/infographic-chi-phi-5-nam-giat-ui-2026.webp</image:loc>
       <image:title>Bài toán chi phí tủ nhận hàng cá nhân và trải nghiệm giặt ủi 24/7 ADELA 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/nhan-hang-khi-di-cong-tac-du-lich-nha-pho-biet-thu-2026</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/infographic-nhan-hang-di-cong-tac-2026.webp</image:loc>
+      <image:title>Cách nhận hàng khi đi công tác, du lịch dài ngày cho nhà phố và biệt thự ADELA 2026</image:title>
     </image:image>
   </url>
 </urlset>
