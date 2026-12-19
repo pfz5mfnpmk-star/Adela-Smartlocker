@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -145,6 +145,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/infographic-nhan-hang-di-cong-tac-2026.webp</image:loc>
       <image:title>Cách nhận hàng khi đi công tác, du lịch dài ngày cho nhà phố và biệt thự ADELA 2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/thiet-ke-hoc-cho-tu-nhan-hang-khi-xay-nha-pho-biet-thu-2026</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/infographic-ban-ve-hoc-cho-cong-2026.webp</image:loc>
+      <image:title>Bản vẽ kích thước hốc chờ tủ nhận hàng khi xây mới nhà phố và biệt thự ADELA 2026</image:title>
     </image:image>
   </url>
 </urlset>
