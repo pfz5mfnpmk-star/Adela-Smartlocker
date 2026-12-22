@@ -515,3 +515,21 @@ table.spec-table td:first-child { font-weight: 500; color: var(--stone); }
 @media (max-width: 600px) {
   .dim-inputs { grid-template-columns: minmax(0, 1fr); }
 }
+
+.bofu-crosslink {
+  margin: 28px 0 22px;
+  padding: 16px 20px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--forest);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--espresso);
+}
+.bofu-crosslink a {
+  color: var(--forest);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
