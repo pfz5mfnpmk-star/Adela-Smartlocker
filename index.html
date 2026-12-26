@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tủ Nhận Hàng Thông Minh Gia Đình ADELA 2026 | Từ 5,1 Triệu</title>
-  <meta name="description" content="Mua tủ nhận hàng thông minh gia đình, biệt thự ADELA: nhận bưu phẩm và giặt ủi 24/7 bằng QR. Giá 2026 từ 5,1 triệu, khảo sát miễn phí tại HN và TP. HCM.">
+  <title>Tủ Nhận Hàng Thông Minh Nhà Phố, Biệt Thự 2026 | ADELA</title>
+  <meta name="description" content="Chống mất đơn Shopee, TikTok khi vắng nhà. Tủ nhận hàng thông minh ADELA nhận đồ 24/7 bằng QR, kích thước 2026 từ 5,1 triệu. Khảo sát miễn phí HN, TPHCM.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#F4F1EA">
 
@@ -54,6 +54,29 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://adela.com.vn/#organization",
+        "name": "Công ty Cổ phần ADELA Building",
+        "alternateName": "ADELA Smart Locker",
+        "url": "https://adela.com.vn/",
+        "taxID": "0109853976",
+        "telephone": "+84385055578",
+        "email": "lienhe@adela.com.vn",
+        "sameAs": [
+          "https://adela.com.vn/",
+          "https://private.adela.com.vn/",
+          "https://quangcao.adela.com.vn/",
+          "https://vendingmachinelocker.adela.com.vn/",
+          "https://xsmartlocker.adela.com.vn/",
+          "https://bar.adela.com.vn/",
+          "https://daomau.adela.com.vn/",
+          "https://tramgiaonhanadela.blogspot.com/",
+          "https://dev.to/daomauvietnam",
+          "https://www.facebook.com/tramgiaonhando",
+          "https://www.youtube.com/@adela8499"
+        ]
+      },
+      {
         "@type": ["Organization", "LocalBusiness"],
         "@id": "https://private.adela.com.vn/#organization",
         "name": "Công ty Cổ phần ADELA Building",
@@ -61,17 +84,18 @@
         "url": "https://private.adela.com.vn/",
         "sameAs": [
           "https://adela.com.vn/",
-          "https://www.facebook.com/tramgiaonhando",
-          "https://www.youtube.com/@adela8499",
+          "https://private.adela.com.vn/",
           "https://quangcao.adela.com.vn/",
-          "https://vendingmachinelocker.adela.com.vn/"
+          "https://vendingmachinelocker.adela.com.vn/",
+          "https://xsmartlocker.adela.com.vn/",
+          "https://bar.adela.com.vn/",
+          "https://daomau.adela.com.vn/",
+          "https://tramgiaonhanadela.blogspot.com/",
+          "https://dev.to/daomauvietnam",
+          "https://www.facebook.com/tramgiaonhando",
+          "https://www.youtube.com/@adela8499"
         ],
-        "parentOrganization": {
-          "@type": "Organization",
-          "@id": "https://adela.com.vn/#organization",
-          "name": "Công ty Cổ phần ADELA Building",
-          "url": "https://adela.com.vn/"
-        },
+        "parentOrganization": { "@id": "https://adela.com.vn/#organization" },
         "logo": {
           "@type": "ImageObject",
           "url": "https://private.adela.com.vn/adela-logo.webp",
@@ -93,6 +117,22 @@
           { "@type": "City", "name": "Thành phố Hồ Chí Minh" }
         ],
         "priceRange": "5.100.000 - 10.700.000 VND"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://private.adela.com.vn/#size-calculator",
+        "name": "Công cụ gợi ý chọn dòng tủ & kích thước ADELA Private Locker",
+        "url": "https://private.adela.com.vn/#goi-y-kich-thuoc",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "inLanguage": "vi-VN",
+        "description": "Công cụ tương tác chọn kích thước và dòng tủ nhận hàng thông minh ADELA phù hợp theo loại nhà (nhà phố, biệt thự, văn phòng nhỏ), số đơn hàng mỗi tuần và loại hàng hay mua.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "VND"
+        },
+        "provider": { "@id": "https://private.adela.com.vn/#organization" }
       },
       {
         "@type": "WebSite",
@@ -1563,6 +1603,140 @@
       }
     }
 
+    /* Interactive Size & Model Calculator (Atelier style) */
+    .calc-band {
+      padding: 88px 0;
+      background: #FBF9F4;
+      border-top: 1px solid rgba(28, 43, 36, 0.08);
+    }
+    .calc-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+    .calc-head h2 {
+      font-family: "Lora", Georgia, serif;
+      font-size: clamp(28px, 3.6vw, 42px);
+      font-weight: 500;
+      line-height: 1.18;
+      color: #16231D;
+      margin: 10px 0 12px;
+    }
+    .calc-head p {
+      font-size: 16px;
+      line-height: 1.65;
+      color: #4D5B53;
+      margin: 0;
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .calc-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      background: #FFFFFF;
+      border: 1px solid rgba(28, 43, 36, 0.11);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .calc-group-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5C6861;
+      margin-bottom: 10px;
+    }
+    .calc-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .calc-chip {
+      appearance: none;
+      border: 1px solid rgba(28, 43, 36, 0.18);
+      background: #F4F1EA;
+      color: #1B2822;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .calc-chip:hover {
+      border-color: #1C4A38;
+    }
+    .calc-chip.is-active {
+      background: #1C4A38;
+      border-color: #1C4A38;
+      color: #FCFBF8;
+    }
+    .calc-result {
+      background: #172B23;
+      color: #FCFBF8;
+      border-radius: 18px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .calc-result-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #D7B98E;
+    }
+    .calc-result-name {
+      font-family: "Lora", Georgia, serif;
+      font-size: clamp(24px, 2.8vw, 30px);
+      font-weight: 500;
+      margin: 0;
+      color: #FCFBF8;
+    }
+    .calc-result-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+      color: rgba(252, 251, 248, 0.85);
+    }
+    .calc-result-meta span {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .calc-result-desc {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: rgba(252, 251, 248, 0.82);
+      margin: 4px 0 6px;
+    }
+    .calc-result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-top: 4px;
+    }
+    .calc-result-link {
+      font-size: 13.5px;
+      color: #D7B98E;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    @media (max-width: 860px) {
+      .calc-band { padding: 64px 0; }
+      .calc-grid { grid-template-columns: 1fr; }
+      .calc-controls, .calc-result { padding: 22px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -1843,6 +2017,62 @@
             </div>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Chương 4.5: Công cụ gợi ý chọn dòng tủ & kích thước (Pure JS, 0 backend) -->
+    <section class="calc-band" id="goi-y-kich-thuoc" aria-labelledby="calc-heading">
+      <div class="container">
+        <div class="calc-head">
+          <span class="eyebrow">Công cụ chọn nhanh · 30 giây</span>
+          <h2 id="calc-heading">Chọn đúng kích thước tủ cho ngôi nhà của bạn.</h2>
+          <p>Dựa trên loại nhà, số đơn hàng Shopee/TikTok mỗi tuần và nhu cầu nhận đồ giặt ủi, ADELA gợi ý cấu hình vừa gọn cổng nhà và tối ưu chi phí nhất.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls" role="region" aria-label="Bộ lọc chọn kích thước tủ">
+            <div>
+              <span class="calc-group-label">1. Loại không gian lắp đặt</span>
+              <div class="calc-chips" data-calc-group="home">
+                <button type="button" class="calc-chip is-active" data-val="nha-pho">Nhà phố / Liền kề</button>
+                <button type="button" class="calc-chip" data-val="biet-thu">Biệt thự</button>
+                <button type="button" class="calc-chip" data-val="van-phong">Văn phòng nhỏ / Căn hộ</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="calc-group-label">2. Số đơn hàng nhận mỗi tuần</span>
+              <div class="calc-chips" data-calc-group="orders">
+                <button type="button" class="calc-chip" data-val="low">1–4 đơn</button>
+                <button type="button" class="calc-chip is-active" data-val="mid">5–12 đơn</button>
+                <button type="button" class="calc-chip" data-val="high">Trên 12 đơn</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="calc-group-label">3. Loại hàng thường nhận</span>
+              <div class="calc-chips" data-calc-group="cargo">
+                <button type="button" class="calc-chip" data-val="mail">Thư tín &amp; gói nhỏ</button>
+                <button type="button" class="calc-chip is-active" data-val="parcel">Thùng Shopee / TikTok</button>
+                <button type="button" class="calc-chip" data-val="laundry">Cả thùng lớn &amp; đồ giặt ủi</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result" id="calcResult" aria-live="polite">
+            <span class="calc-result-tag">Cấu hình đề xuất</span>
+            <h3 class="calc-result-name" id="calcModelName">ADELA Private Locker</h3>
+            <div class="calc-result-meta">
+              <span id="calcSize">100 × 60 × 60 cm (~360 L)</span>
+              <span id="calcPrice">10,7 triệu đ</span>
+            </div>
+            <p class="calc-result-desc" id="calcDesc">Phù hợp nhà phố nhận 5–12 đơn/tuần: khoang rộng chứa trọn thùng Shopee/TikTok cỡ vừa và lớn, tích hợp thanh treo đồ giặt ủi, mở QR dùng 1 lần chống mất đơn khi vắng nhà.</p>
+            <div class="calc-result-actions">
+              <button type="button" class="btn btn-ivory" id="calcApplyBtn">Chọn mẫu này &amp; giữ ưu đãi</button>
+              <a href="/so-sanh-private-locker-mailbox-locker" class="calc-result-link">Xem bảng so sánh chi tiết →</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2264,6 +2494,110 @@
             });
         });
       }
+      // 4.5. Interactive Size & Model Calculator (Pure JS, 0 backend)
+      (function initSizeCalculator() {
+        var state = { home: 'nha-pho', orders: 'mid', cargo: 'parcel' };
+        var modelNameEl = document.getElementById('calcModelName');
+        var sizeEl = document.getElementById('calcSize');
+        var priceEl = document.getElementById('calcPrice');
+        var descEl = document.getElementById('calcDesc');
+        var applyBtn = document.getElementById('calcApplyBtn');
+        if (!modelNameEl || !applyBtn) return;
+
+        var currentRec = {
+          product: 'private',
+          label: 'ADELA Private Locker (100×60×60 cm · 360L)'
+        };
+
+        var homeLabels = {
+          'nha-pho': 'nhà phố / liền kề',
+          'biet-thu': 'biệt thự',
+          'van-phong': 'văn phòng nhỏ / căn hộ'
+        };
+        var orderLabels = {
+          'low': '1–4 đơn/tuần',
+          'mid': '5–12 đơn/tuần',
+          'high': 'trên 12 đơn/tuần'
+        };
+        var cargoLabels = {
+          'mail': 'thư tín & gói nhỏ',
+          'parcel': 'thùng hàng Shopee/TikTok',
+          'laundry': 'thùng lớn & đồ giặt ủi'
+        };
+
+        function compute() {
+          var product = 'private';
+          var name = 'ADELA Private Locker';
+          var size = '100 × 60 × 60 cm (~360 L)';
+          var price = '10,7 triệu đ';
+          var desc = '';
+
+          if (state.home === 'biet-thu' && state.orders === 'high' && state.cargo !== 'mail') {
+            product = 'both';
+            name = 'Combo Private + Mailbox';
+            size = '100×60×60 cm + 50×50×25 cm';
+            price = '15,8 triệu đ';
+            desc = 'Tối ưu cho biệt thự nhận trên 12 đơn/tuần: Mailbox gắn trụ cổng nhận thư tín, hóa đơn nhanh; Private đặt hiên nhận thùng hàng lớn và treo 5–7 bộ đồ giặt ủi 24/7.';
+          } else if (state.cargo === 'mail' && state.orders !== 'high') {
+            product = 'mailbox';
+            name = 'ADELA Mailbox Locker';
+            size = '50 × 50 × 25 cm (gắn tường)';
+            price = '5,1 triệu đ';
+            desc = 'Gọn gàng chỉ dày 25 cm cho ' + homeLabels[state.home] + ' nhận ' + orderLabels[state.orders] + ': gồm 2 khe thư khổ A4 và 1 khoang bưu phẩm QR chống trộm.';
+          } else if (state.home === 'van-phong' && state.cargo !== 'laundry' && state.orders === 'low') {
+            product = 'mailbox';
+            name = 'ADELA Mailbox Locker';
+            size = '50 × 50 × 25 cm (gắn tường)';
+            price = '5,1 triệu đ';
+            desc = 'Lựa chọn tiết kiệm cho văn phòng nhỏ/căn hộ: nhận hợp đồng A4 và bưu phẩm cỡ nhỏ 24/7 bằng mã QR dùng 1 lần, không chiếm diện tích sảnh.';
+          } else {
+            product = 'private';
+            name = 'ADELA Private Locker';
+            size = '100 × 60 × 60 cm (~360 L)';
+            price = '10,7 triệu đ';
+            desc = 'Phù hợp ' + homeLabels[state.home] + ' nhận ' + orderLabels[state.orders] + ': khoang 360 lít chứa trọn thùng Shopee/TikTok cỡ vừa và lớn, tích hợp thanh treo đồ giặt ủi và khóa QR chống mất đơn khi vắng nhà.';
+          }
+
+          currentRec = { product: product, label: name + ' (' + size + ')' };
+          modelNameEl.textContent = name;
+          sizeEl.textContent = size;
+          priceEl.textContent = price;
+          descEl.textContent = desc;
+        }
+
+        document.querySelectorAll('.calc-chips').forEach(function (group) {
+          var key = group.getAttribute('data-calc-group');
+          group.querySelectorAll('.calc-chip').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              group.querySelectorAll('.calc-chip').forEach(function (b) { b.classList.remove('is-active'); });
+              btn.classList.add('is-active');
+              state[key] = btn.getAttribute('data-val');
+              compute();
+            });
+          });
+        });
+
+        applyBtn.addEventListener('click', function () {
+          var radioId = currentRec.product === 'mailbox' ? 'prodMailbox' : (currentRec.product === 'both' ? 'prodBoth' : 'prodPrivate');
+          var radio = document.getElementById(radioId);
+          if (radio) radio.checked = true;
+          var noteEl = document.getElementById('fNote');
+          if (noteEl) {
+            noteEl.value = 'Gợi ý từ công cụ chọn tủ: ' + currentRec.label + ' | Nhà: ' + homeLabels[state.home] + ', ' + orderLabels[state.orders] + ', hay nhận: ' + cargoLabels[state.cargo] + '.';
+          }
+          var target = document.getElementById('dat-truoc');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'calculator_apply', {
+              event_category: 'engagement',
+              event_label: currentRec.product
+            });
+          }
+        });
+
+        compute();
+      })();
+
       // 5. Track hotline click conversions in GA4
       document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
         link.addEventListener('click', function () {
