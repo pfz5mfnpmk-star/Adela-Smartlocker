@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://private.adela.com.vn/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -195,6 +195,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-dat-truoc-private-tet-2026.webp</image:loc>
       <image:title>Đặt trước tủ nhận hàng thông minh ADELA đón Tết 2027, ưu đãi đến 31/12/2026</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/nhan-hang-shopee-khi-ve-que-an-tet-2027</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-nhan-hang-dem.webp</image:loc>
+      <image:title>Nhận hàng Shopee an toàn khi về quê ăn Tết Đinh Mùi 2027 với tủ thông minh ADELA</image:title>
     </image:image>
   </url>
 </urlset>
