@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -316,7 +330,7 @@
       <p>Tùy độ rộng trụ cổng và kích cỡ bưu kiện gia đình thường xuyên đặt mua, bạn nên chọn 1 trong 2 cấu hình tiêu chuẩn dưới đây thay vì mua tủ quá nhỏ gây thiếu chỗ hoặc quá cồng kềnh làm chật lối đi:</p>
 
       <figure class="article-figure">
-        <img src="/adela-mailbox-can-ho-kien-truc.webp" alt="ADELA Mailbox Locker gắn tường gọn gàng trên mảng tường mặt tiền kiến trúc tối giản" width="960" height="720" loading="lazy">
+        <img src="/adela-mailbox-can-ho-kien-truc.webp" alt="ADELA Mailbox Locker gắn tường gọn gàng trên mảng tường mặt tiền kiến trúc tối giản" width="960" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>ADELA Mailbox Locker (sâu 25 cm) gắn gọn trên trụ cổng hoặc vách mặt tiền nhà phố, shophouse có lối đi hẹp.</span>
           <span>Ảnh minh họa không gian (AI)</span>
