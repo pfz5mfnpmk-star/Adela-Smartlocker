@@ -1739,6 +1739,55 @@
       align-items: center;
       margin-top: 4px;
     }
+    .calc-dim-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .calc-dim-input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid rgba(28, 43, 36, 0.18);
+      border-radius: 10px;
+      background: #F4F1EA;
+      color: #1B2822;
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .calc-dim-input:focus {
+      outline: 2px solid #1C4A38;
+      outline-offset: 1px;
+      background: #FFFFFF;
+    }
+    .calc-fit-note {
+      font-size: 13px;
+      line-height: 1.5;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(252, 251, 248, 0.08);
+      border: 1px solid rgba(252, 251, 248, 0.16);
+      color: #ECE7DC;
+    }
+    .calc-fit-note.is-warn {
+      background: rgba(217, 155, 67, 0.18);
+      border-color: rgba(217, 155, 67, 0.45);
+      color: #FFE8C2;
+    }
+    .calc-copy-btn {
+      appearance: none;
+      border: 1px solid rgba(252, 251, 248, 0.35);
+      background: transparent;
+      color: #FCFBF8;
+      padding: 11px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .calc-copy-btn:hover {
+      background: rgba(252, 251, 248, 0.12);
+    }
     .calc-result-link {
       font-size: 13.5px;
       color: #D7B98E;
@@ -1803,8 +1852,8 @@
       <div class="container hero-content">
         <div class="hero-grid">
           <div class="hero-copy">
-            <span class="eyebrow hero-eyebrow">Bộ sưu tập 2027 · Biệt thự &amp; Căn hộ</span>
-            <h1>ADELA Private Locker.<br><em>Tủ thông minh cá nhân</em><br>cho ngôi nhà riêng tư.</h1>
+            <span class="eyebrow hero-eyebrow">ADELA Private Locker · Bộ sưu tập 2027</span>
+            <h1>Tủ nhận hàng thông minh<br><em>cho nhà phố, biệt thự</em></h1>
             <p class="hero-sub">Giao nhận bưu phẩm và đồ giặt ủi tự động 24/7 bằng mã QR — hài hòa với kiến trúc ngôi nhà như một chi tiết nội thất tinh tuyển.</p>
             <div class="hero-cta">
               <a href="#dat-truoc" class="btn btn-ivory">Đặt trước ưu đãi</a>
@@ -2071,6 +2120,14 @@
                 <button type="button" class="calc-chip" data-val="laundry">Cả thùng lớn &amp; đồ giặt ủi</button>
               </div>
             </div>
+
+            <div>
+              <span class="calc-group-label">4. Khe cổng / hộc tường dự kiến (cm, tùy chọn)</span>
+              <div class="calc-dim-row">
+                <input type="number" class="calc-dim-input" id="calcWidth" min="20" max="300" inputmode="numeric" placeholder="Rộng (vd: 65)" aria-label="Chiều rộng khe cổng hoặc hộc tường tính bằng cm">
+                <input type="number" class="calc-dim-input" id="calcDepth" min="15" max="200" inputmode="numeric" placeholder="Sâu (vd: 65)" aria-label="Chiều sâu khe cổng hoặc hộc tường tính bằng cm">
+              </div>
+            </div>
           </div>
 
           <div class="calc-result" id="calcResult" aria-live="polite">
@@ -2081,9 +2138,12 @@
               <span id="calcPrice">10,7 triệu đ</span>
             </div>
             <p class="calc-result-desc" id="calcDesc">Phù hợp nhà phố nhận 5–12 đơn/tuần: khoang rộng chứa trọn thùng Shopee/TikTok cỡ vừa và lớn, tích hợp thanh treo đồ giặt ủi, mở QR dùng 1 lần chống mất đơn khi vắng nhà.</p>
+            <div class="calc-fit-note" id="calcFitNote">Khuyến nghị chừa hộc tường ≥65 × 65 cm (cao ≥105 cm), nguồn điện 220V và WiFi ổn định.</div>
             <div class="calc-result-actions">
               <button type="button" class="btn btn-ivory" id="calcApplyBtn">Chọn mẫu này &amp; giữ ưu đãi</button>
-              <a href="/so-sanh-private-locker-mailbox-locker" class="calc-result-link">Xem bảng so sánh chi tiết →</a>
+              <button type="button" class="calc-copy-btn" id="calcCopyBtn">Copy thông số gửi thợ</button>
+              <a href="/so-sanh-private-locker-mailbox-locker" class="calc-result-link">So sánh chi tiết →</a>
+              <a href="/bang-gia-tu-nhan-hang-thong-minh-gia-dinh-2026" class="calc-result-link">Xem bảng giá 2026 →</a>
             </div>
           </div>
         </div>
@@ -2517,12 +2577,17 @@
         var sizeEl = document.getElementById('calcSize');
         var priceEl = document.getElementById('calcPrice');
         var descEl = document.getElementById('calcDesc');
+        var fitNoteEl = document.getElementById('calcFitNote');
+        var widthEl = document.getElementById('calcWidth');
+        var depthEl = document.getElementById('calcDepth');
+        var copyBtn = document.getElementById('calcCopyBtn');
         var applyBtn = document.getElementById('calcApplyBtn');
         if (!modelNameEl || !applyBtn) return;
 
         var currentRec = {
           product: 'private',
-          label: 'ADELA Private Locker (100×60×60 cm · 360L)'
+          label: 'ADELA Private Locker (100×60×60 cm · 360L)',
+          niche: 'rộng ≥65 cm, sâu ≥65 cm, cao ≥105 cm'
         };
 
         var homeLabels = {
@@ -2574,11 +2639,74 @@
             desc = 'Phù hợp ' + homeLabels[state.home] + ' nhận ' + orderLabels[state.orders] + ': khoang 360 lít chứa trọn thùng Shopee/TikTok cỡ vừa và lớn, tích hợp thanh treo đồ giặt ủi và khóa QR chống mất đơn khi vắng nhà.';
           }
 
-          currentRec = { product: product, label: name + ' (' + size + ')' };
+          var niche = product === 'mailbox'
+            ? 'rộng ≥55 cm, sâu ≥30 cm, cao ≥55 cm (gắn tường)'
+            : (product === 'both'
+              ? 'Mailbox gắn trụ cổng ≥55×30 cm + Private ≥65×65×105 cm'
+              : 'rộng ≥65 cm, sâu ≥65 cm, cao ≥105 cm');
+
+          var wVal = widthEl ? parseInt(widthEl.value, 10) : NaN;
+          var dVal = depthEl ? parseInt(depthEl.value, 10) : NaN;
+          var fitMsg = 'Khuyến nghị chừa hộc tường ' + niche + ', nguồn điện 220V và WiFi ổn định.';
+          var fitWarn = false;
+
+          if (!isNaN(wVal) || !isNaN(dVal)) {
+            if (product !== 'mailbox' && ((!isNaN(wVal) && wVal < 62) || (!isNaN(dVal) && dVal < 62))) {
+              if ((!isNaN(wVal) && wVal >= 52) && (isNaN(dVal) || dVal >= 27)) {
+                fitMsg = 'Khe ' + (isNaN(wVal) ? '?' : wVal) + ' × ' + (isNaN(dVal) ? '?' : dVal) + ' cm hơi hẹp cho Private Locker (60×60 cm) nhưng vừa gọn Mailbox Locker (50×50×25 cm), hoặc mở rộng hộc lên ≥65×65 cm.';
+              } else {
+                fitMsg = 'Khe ' + (isNaN(wVal) ? '?' : wVal) + ' × ' + (isNaN(dVal) ? '?' : dVal) + ' cm chưa đủ lắp âm hộc (Private cần ≥65×65 cm, Mailbox cần ≥55×30 cm). Có thể đặt nổi sát tường hoặc liên hệ kỹ thuật khảo sát.';
+              }
+              fitWarn = true;
+            } else if (product === 'mailbox' && ((!isNaN(wVal) && wVal < 52) || (!isNaN(dVal) && dVal < 27))) {
+              fitMsg = 'Khe ' + (isNaN(wVal) ? '?' : wVal) + ' × ' + (isNaN(dVal) ? '?' : dVal) + ' cm hơi sát cho Mailbox Locker (50×50×25 cm). Nên chừa tối thiểu rộng ≥55 cm, sâu ≥30 cm.';
+              fitWarn = true;
+            } else {
+              fitMsg = 'Vừa đẹp khe ' + (isNaN(wVal) ? '≥65' : wVal) + ' × ' + (isNaN(dVal) ? '≥65' : dVal) + ' cm. Nhớ chừa sẵn ổ cắm 220V âm tường phía sau tủ và bắt sóng WiFi tại cổng.';
+            }
+          }
+
+          currentRec = { product: product, label: name + ' (' + size + ')', price: price, niche: niche };
           modelNameEl.textContent = name;
           sizeEl.textContent = size;
           priceEl.textContent = price;
           descEl.textContent = desc;
+          if (fitNoteEl) {
+            fitNoteEl.textContent = fitMsg;
+            fitNoteEl.classList.toggle('is-warn', fitWarn);
+          }
+        }
+
+        if (widthEl) widthEl.addEventListener('input', compute);
+        if (depthEl) depthEl.addEventListener('input', compute);
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            var specText = 'THÔNG SỐ LẮP ĐẶT TỦ NHẬN HÀNG THÔNG MINH ADELA\n'
+              + '- Mẫu đề xuất: ' + currentRec.label + '\n'
+              + '- Giá Pre-order 2026: ' + currentRec.price + '\n'
+              + '- Kích thước hộc chờ khuyến nghị: ' + currentRec.niche + '\n'
+              + '- Hạ tầng: Nguồn điện 220V + WiFi ổn định\n'
+              + '- Khảo sát kỹ thuật miễn phí (HN/TPHCM): 0385 055 578\n'
+              + '- Chi tiết: https://private.adela.com.vn/#goi-y-kich-thuoc';
+            function doneCopy() {
+              var oldTxt = copyBtn.textContent;
+              copyBtn.textContent = 'Đã copy thông số!';
+              setTimeout(function () { copyBtn.textContent = oldTxt; }, 2200);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(specText).then(doneCopy).catch(function () {
+                window.prompt('Copy thông số gửi thợ thi công:', specText);
+              });
+            } else {
+              window.prompt('Copy thông số gửi thợ thi công:', specText);
+            }
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'calculator_copy_spec', {
+                event_category: 'engagement',
+                event_label: currentRec.product
+              });
+            }
+          });
         }
 
         document.querySelectorAll('.calc-chips').forEach(function (group) {
