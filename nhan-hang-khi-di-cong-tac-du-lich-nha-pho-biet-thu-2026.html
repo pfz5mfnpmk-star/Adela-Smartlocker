@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -291,7 +305,7 @@
       <p>Kế thừa kiến trúc khóa điện tử ổn định từ hệ sinh thái <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">tủ giao nhận thông minh ADELA</a>, cơ chế vận hành của dòng tủ cá nhân được thiết kế để chủ nhà quản lý xuyên biên giới mà không cần tiết lộ mật khẩu cố định cho bất kỳ ai. Khi đang ngồi tại sân bay hay phòng họp ở thành phố khác và shipper gọi đến cổng, bạn chỉ mất vài giây tạo một mã QR dùng một lần trên ứng dụng ADELA rồi gửi qua tin nhắn.</p>
 
       <figure class="article-figure">
-        <img src="/infographic-phan-quyen-gia-dinh-qr-2026.webp" alt="Infographic ma trận phân quyền 3 lớp giữa gia chủ, shipper và người thân trên ADELA Private Locker" width="1280" height="720" loading="lazy">
+        <img src="/infographic-phan-quyen-gia-dinh-qr-2026.webp" alt="Infographic ma trận phân quyền 3 lớp giữa gia chủ, shipper và người thân trên ADELA Private Locker" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>Ma trận phân quyền 3 lớp: toàn quyền từ xa cho gia chủ, mở 1 lượt tự khóa cho shipper và quyền hỗ trợ kèm chìa cơ dự phòng.</span>
           <span>ADELA Atelier · Infographic 2026</span>
