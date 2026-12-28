@@ -38,15 +38,29 @@
   <link rel="preload" as="image" href="adela-private-hero-biet-thu.webp" type="image/webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
 
   <!-- Google Analytics 4 (ADELA Private Locker — marketing@adela.com.vn) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -1849,7 +1863,7 @@
                   alt="Chủ nhà quét mã QR trên điện thoại mở tủ ADELA Private Locker vào buổi tối"
                   width="960"
                   height="720"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
               </figure>
               <figure class="lookbook-slide" data-slide="1">
                 <img
@@ -1857,7 +1871,7 @@
                   alt="Không gian bên trong tủ ADELA Private Locker với thanh treo áo khoác giặt ủi và bưu kiện gọn gàng"
                   width="960"
                   height="720"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
               </figure>
               <figure class="lookbook-slide" data-slide="2">
                 <img
@@ -1865,7 +1879,7 @@
                   alt="Tủ ADELA Mailbox Locker gắn gọn gàng trên tường đá và gỗ sồi tại sảnh căn hộ"
                   width="960"
                   height="720"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
               </figure>
             </div>
             <div class="stage-footnote">
@@ -1917,7 +1931,7 @@
                 alt="ADELA Private Locker – Tủ thông minh cá nhân 360 lít bằng thép sơn tĩnh điện cho biệt thự và nhà phố"
                 width="680"
                 height="1090"
-                loading="lazy">
+                loading="lazy" decoding="async">
             </div>
             <div class="product-caption">
               <span>ADELA Private Locker</span>
@@ -1972,7 +1986,7 @@
                 alt="ADELA Mailbox Locker – Tủ hộp thư và bưu phẩm thông minh gắn tường cho căn hộ và văn phòng"
                 width="900"
                 height="985"
-                loading="lazy">
+                loading="lazy" decoding="async">
             </div>
             <div class="product-caption">
               <span>ADELA Mailbox Locker</span>
@@ -2251,7 +2265,7 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-brand">
-          <img src="/adela-logo.webp" alt="ADELA" width="260" height="71" loading="lazy">
+          <img src="/adela-logo.webp" alt="ADELA" width="260" height="71" loading="lazy" decoding="async">
           <p><strong>Công ty Cổ phần ADELA Building</strong> · MST: 0109853976<br>Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội</p>
           <p style="margin-top:10px; font-size:12.5px;">Giải pháp thuộc <a href="https://adela.com.vn/" rel="noopener noreferrer" style="color:var(--espresso); font-weight:500; text-decoration:underline; text-underline-offset:3px;">hệ sinh thái ADELA</a> · Cụm BĐS &amp; Chung cư: <a href="https://quangcao.adela.com.vn/" rel="noopener noreferrer" style="text-decoration:underline; text-underline-offset:3px;">Quảng cáo Smart Locker</a> · <a href="https://vendingmachinelocker.adela.com.vn/" rel="noopener noreferrer" style="text-decoration:underline; text-underline-offset:3px;">Tủ bán hàng tự động</a></p>
         </div>
