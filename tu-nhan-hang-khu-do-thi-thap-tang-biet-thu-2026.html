@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -285,7 +299,7 @@
       <p>Kế thừa phần cứng khóa điện tử ổn định từ hệ sinh thái <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">tủ giao nhận thông minh ADELA</a>, gia chủ phân khu thấp tầng chỉ cần nguồn điện dân dụng 220V và sóng WiFi gia đình mà không phải đào rãnh kéo dây LAN phức tạp. Với nhà liền kề có trụ cổng hẹp, <strong>ADELA Mailbox Locker</strong> (50 × 50 × 25 cm, 5,1 triệu đ) gắn gọn mặt trong trụ cổng đủ xử lý trọn thư tín A4 và kiện hàng hằng ngày. Với biệt thự song lập, đơn lập hay gia đình dùng dịch vụ giặt ủi thường xuyên, <strong>ADELA Private Locker 360L</strong> (100 × 60 × 60 cm, 10,7 triệu đ) đặt sàn độc lập dưới mái hiên hoặc cạnh gara mà không cần đục phá tường rào.</p>
 
       <figure class="article-figure">
-        <img src="/adela-private-nhan-hang-dem.webp" alt="Gia chủ trở về biệt thự buổi tối mở tủ ADELA Private Locker lấy hàng bằng điện thoại" width="1280" height="720" loading="lazy">
+        <img src="/adela-private-nhan-hang-dem.webp" alt="Gia chủ trở về biệt thự buổi tối mở tủ ADELA Private Locker lấy hàng bằng điện thoại" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>Dù trở về biệt thự lúc 21h–22h hay đang đi công tác xa, gia chủ vẫn kiểm soát trọn từng lượt đóng mở trên điện thoại.</span>
           <span>Ảnh minh họa không gian (AI)</span>
