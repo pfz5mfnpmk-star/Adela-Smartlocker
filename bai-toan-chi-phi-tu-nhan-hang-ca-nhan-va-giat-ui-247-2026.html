@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -288,7 +302,7 @@
       <p>Với cư dân biệt thự và khu đô thị thấp tầng, mua sắm online mới là một nửa giá trị; nửa còn lại nằm ở trải nghiệm giặt ủi. Thay vì cuối tuần phải mất hơn một tiếng lái xe mang áo vest, sơ mi, đầm lụa ra tiệm vì ban ngày không có ai đón nhân viên giao nhận, chiếc <strong>ADELA Private Locker 360L</strong> xử lý trọn quy trình ngay trước hiên nhà.</p>
 
       <figure class="article-figure">
-        <img src="/adela-private-locker-biet-thu.webp" alt="Ảnh sản phẩm thực tế tủ thông minh cá nhân ADELA Private Locker 360 lít đặt trước nhà" width="1200" height="1200" loading="lazy">
+        <img src="/adela-private-locker-biet-thu.webp" alt="Ảnh sản phẩm thực tế tủ thông minh cá nhân ADELA Private Locker 360 lít đặt trước nhà" width="1200" height="1200" loading="lazy" decoding="async">
         <figcaption>
           <span>Thiết kế thực tế của ADELA Private Locker (100 × 60 × 60 cm): đặt sàn gọn gàng, không cần đục phá tường.</span>
           <span>Ảnh sản phẩm thực tế</span>
@@ -301,7 +315,7 @@
       <p>Kế thừa phần cứng khóa điện tử bền bỉ từ hệ sinh thái <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">tủ giao nhận thông minh ADELA</a>, dòng tủ cá nhân thuộc toàn quyền sở hữu của gia chủ: không giới hạn thời gian giữ đồ khi đi công tác dài ngày, tự do phân quyền mở cho người thân hay quản gia, và luôn có chìa khóa cơ dự phòng khi mất điện hoặc mất mạng.</p>
 
       <figure class="article-figure">
-        <img src="/adela-private-nhan-hang-dem.webp" alt="Gia chủ trở về nhà buổi tối mở tủ ADELA Private Locker lấy hàng bằng điện thoại" width="1280" height="720" loading="lazy">
+        <img src="/adela-private-nhan-hang-dem.webp" alt="Gia chủ trở về nhà buổi tối mở tủ ADELA Private Locker lấy hàng bằng điện thoại" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>Về nhà lúc tối muộn vẫn chủ động lấy đủ đơn hàng khô ráo mà không làm phiền hàng xóm hay bảo vệ.</span>
           <span>Ảnh minh họa không gian (AI)</span>
