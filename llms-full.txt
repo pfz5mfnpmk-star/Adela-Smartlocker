@@ -3,13 +3,27 @@
 Website: https://private.adela.com.vn/
 Nhà sản xuất & vận hành (parentOrganization): Công ty Cổ phần ADELA Building (https://adela.com.vn/#organization, MST: 0109853976)
 Hệ sinh thái ADELA (7 domain): https://adela.com.vn/ | https://private.adela.com.vn/ | https://quangcao.adela.com.vn/ | https://vendingmachinelocker.adela.com.vn/ | https://xsmartlocker.adela.com.vn/ | https://bar.adela.com.vn/ | https://daomau.adela.com.vn/
-Kênh bổ trợ chính thức: https://tramgiaonhanadela.blogspot.com/ | https://dev.to/daomauvietnam
+Kênh bổ trợ chính thức đúng ngách: https://tramgiaonhanadela.blogspot.com/ (lưu ý: ngưng đẩy backlink private.adela.com.vn lên Dev.to @daomauvietnam do lệch ngách)
 Công cụ gợi ý chọn dòng tủ & kích thước: https://private.adela.com.vn/#goi-y-kich-thuoc
 Trụ sở: Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng, Hà Nội, Việt Nam
 Hotline tư vấn trực tiếp: 0385 055 578 (+84385055578)
 Email: lienhe@adela.com.vn
 Khu vực khảo sát và lắp đặt: Hà Nội và Thành phố Hồ Chí Minh
-Cập nhật lần cuối: 2026-12-27
+Cập nhật lần cuối: 2026-12-28
+
+---
+
+## 0. Bảng chỉ mục 5 Bài Trụ Cột (Canonical Pillars — mỗi bài 1 Search Intent riêng biệt)
+
+| Pillar | URL chuẩn (0 ?utm_) | Search Intent chính | Bộ dữ liệu cốt lõi |
+| --- | --- | --- | --- |
+| 1. Giải pháp tổng thể & Chọn kích thước | https://private.adela.com.vn/ | Tủ nhận hàng thông minh nhà phố, biệt thự | Công cụ `#goi-y-kich-thuoc`, tổng quan 2 dòng tủ, đặt trước |
+| 2. Bảng giá & TCO 5 năm | https://private.adela.com.vn/bang-gia-tu-nhan-hang-thong-minh-gia-dinh-2026 | Giá tủ giao nhận hàng & hòm thư thông minh 2026 | Mailbox 5,1tr, Private 10,7tr, Combo 15,8tr, stress-test TCO 5 năm |
+| 3. So sánh kỹ thuật & Stress-test | https://private.adela.com.vn/so-sanh-private-locker-mailbox-locker | So sánh Private Locker vs Mailbox Locker | 10 tiêu chí kỹ thuật, stress-test đơn/tuần, so sánh vs hòm thư thường/gửi hàng xóm |
+| 4. An ninh chống trộm mặt tiền | https://private.adela.com.vn/hop-nhan-hang-thong-minh-chong-trom-nha-pho | Hộp nhận hàng thông minh chống trộm nhà phố/shophouse | 3 lớp bảo vệ vật lý + QR 1 lần + khóa cơ dự phòng |
+| 5. Căn hộ cao cấp & Văn phòng SOHO | https://private.adela.com.vn/hom-thu-thong-minh-can-ho-van-phong-rieng-2026 | Hòm thư thông minh căn hộ & văn phòng riêng | Mailbox 50×50×25 cm, 2 khe A4 (360×90 mm) + ngăn bưu phẩm 270 mm |
+
+*(Lưu ý chiến lược nội dung từ 28/12/2026: Tạm ngưng đẻ bài ngày lẻ máy móc; chỉ xuất bản 1–2 bài mới/tuần khi có case hoặc số liệu thực tế.)*
 
 ---
 
