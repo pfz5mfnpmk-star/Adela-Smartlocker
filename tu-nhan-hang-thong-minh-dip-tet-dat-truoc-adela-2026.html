@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -295,7 +309,7 @@
       <p>Nếu nhà vừa có nhiều thư tín, hóa đơn, hợp đồng quan trọng lại thường xuyên nhận kiện hàng lớn từ tiệm giặt ủi, phương án <strong>Combo Private + Mailbox (15,8 triệu đồng)</strong> giúp phân luồng thư từ và thùng hàng tách bạch ngay tại cổng, giữ mặt tiền luôn gọn gàng.</p>
 
       <figure class="article-figure">
-        <img src="/adela-dat-truoc-mailbox-noi-that-2026.webp" alt="Tủ nhận thư và bưu phẩm thông minh ADELA Mailbox Locker gắn tường gọn gàng tại sảnh căn hộ và văn phòng" width="1280" height="720" loading="lazy">
+        <img src="/adela-dat-truoc-mailbox-noi-that-2026.webp" alt="Tủ nhận thư và bưu phẩm thông minh ADELA Mailbox Locker gắn tường gọn gàng tại sảnh căn hộ và văn phòng" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>ADELA Mailbox Locker mỏng 25 cm phù hợp cho trụ cổng hẹp, cửa căn hộ cao cấp và văn phòng nhỏ tại gia.</span>
           <span>ADELA Mailbox Locker · Pre-order 2026</span>
