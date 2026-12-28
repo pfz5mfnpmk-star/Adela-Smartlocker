@@ -41,49 +41,87 @@
 
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "AboutPage",
-        "name": "Về Công ty Cổ phần ADELA Building & Kho Dữ Liệu Mở",
-        "url": "https://private.adela.com.vn/gioi-thieu",
-        "inLanguage": "vi-VN",
-        "about": { "@id": "https://private.adela.com.vn/#organization" }
-      },
-      {
-        "@type": "Dataset",
-        "name": "ADELA Private Locker & Mailbox Locker Technical Specifications (Vietnam 2026–2027)",
-        "description": "Bộ dữ liệu mở chuẩn hóa thông số kỹ thuật, kích thước, dung tích, cơ chế mở khóa và mức giá Pre-order của các dòng tủ thông minh cá nhân ADELA tại Việt Nam.",
-        "url": "https://private.adela.com.vn/gioi-thieu",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "inLanguage": "vi-VN",
-        "creator": {
-          "@type": "Organization",
-          "name": "Công ty Cổ phần ADELA Building",
-          "url": "https://private.adela.com.vn/"
-        },
-        "distribution": [
-          {
-            "@type": "DataDownload",
-            "encodingFormat": "application/json",
-            "contentUrl": "https://private.adela.com.vn/dataset-adela-private-locker.json"
-          },
-          {
-            "@type": "DataDownload",
-            "encodingFormat": "text/csv",
-            "contentUrl": "https://private.adela.com.vn/dataset-adela-private-locker.csv"
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "ADELA Private Locker", "item": "https://private.adela.com.vn/" },
-          { "@type": "ListItem", "position": 2, "name": "Giới thiệu & Open Dataset", "item": "https://private.adela.com.vn/gioi-thieu" }
-        ]
-      }
-    ]
-  }
+    "@context":  "https://schema.org",
+    "@graph":  [
+                   {
+                       "@type":  "Organization",
+                       "@id":  "https://adela.com.vn/#organization",
+                       "name":  "Công ty Cổ phần ADELA Building",
+                       "url":  "https://adela.com.vn/",
+                       "taxID":  "0109853976",
+                       "telephone":  "+84385055578",
+                       "email":  "lienhe@adela.com.vn",
+                       "address":  {
+                                       "@type":  "PostalAddress",
+                                       "streetAddress":  "Số 15 CTT7 KĐT Kiến Hưng Luxury, phường Kiến Hưng",
+                                       "addressLocality":  "Hà Nội",
+                                       "addressCountry":  "VN"
+                                   },
+                       "sameAs":  [
+                                      "https://adela.com.vn/",
+                                      "https://private.adela.com.vn/",
+                                      "https://quangcao.adela.com.vn/",
+                                      "https://vendingmachinelocker.adela.com.vn/",
+                                      "https://xsmartlocker.adela.com.vn/",
+                                      "https://bar.adela.com.vn/",
+                                      "https://daomau.adela.com.vn/",
+                                      "https://tramgiaonhanadela.blogspot.com/",
+                                      "https://dev.to/daomauvietnam"
+                                  ]
+                   },
+                   {
+                       "@type":  "AboutPage",
+                       "name":  "Về Công ty Cổ phần ADELA Building \u0026 Kho Dữ Liệu Mở",
+                       "url":  "https://private.adela.com.vn/gioi-thieu",
+                       "inLanguage":  "vi-VN",
+                       "about":  {
+                                     "@id":  "https://private.adela.com.vn/#organization"
+                                 }
+                   },
+                   {
+                       "@type":  "Dataset",
+                       "name":  "ADELA Private Locker \u0026 Mailbox Locker Technical Specifications (Vietnam 2026–2027)",
+                       "description":  "Bộ dữ liệu mở chuẩn hóa thông số kỹ thuật, kích thước, dung tích, cơ chế mở khóa và mức giá Pre-order của các dòng tủ thông minh cá nhân ADELA tại Việt Nam.",
+                       "url":  "https://private.adela.com.vn/gioi-thieu",
+                       "license":  "https://creativecommons.org/licenses/by/4.0/",
+                       "inLanguage":  "vi-VN",
+                       "creator":  {
+                                       "@type":  "Organization",
+                                       "name":  "Công ty Cổ phần ADELA Building",
+                                       "url":  "https://private.adela.com.vn/"
+                                   },
+                       "distribution":  [
+                                            {
+                                                "@type":  "DataDownload",
+                                                "encodingFormat":  "application/json",
+                                                "contentUrl":  "https://private.adela.com.vn/dataset-adela-private-locker.json"
+                                            },
+                                            {
+                                                "@type":  "DataDownload",
+                                                "encodingFormat":  "text/csv",
+                                                "contentUrl":  "https://private.adela.com.vn/dataset-adela-private-locker.csv"
+                                            }
+                                        ]
+                   },
+                   {
+                       "@type":  "BreadcrumbList",
+                       "itemListElement":  [
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  1,
+                                                   "name":  "ADELA Private Locker",
+                                                   "item":  "https://private.adela.com.vn/"
+                                               },
+                                               {
+                                                   "@type":  "ListItem",
+                                                   "position":  2,
+                                                   "name":  "Giới thiệu \u0026 Open Dataset",
+                                                   "item":  "https://private.adela.com.vn/gioi-thieu"
+                                               }
+                                           ]
+                   }
+               ]
+}
   </script>
 </head>
 <body>
