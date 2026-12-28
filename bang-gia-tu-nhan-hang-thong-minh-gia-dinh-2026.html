@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -285,7 +299,7 @@
       <p>Điều khiến nhiều chủ nhà yên tâm nhất khi chọn ADELA là cơ chế sở hữu một lần trọn đời, hoàn toàn không thu phí thuê ngăn theo giờ hay phí mở tủ theo lượt. Trong mức giá đã bao gồm trọn bộ thân thép sơn tĩnh điện chuẩn ngoài trời, cơ cấu chốt khóa điện tử điều khiển qua mã QR và ứng dụng di động, ổ chìa khóa cơ dự phòng độc lập khi mất điện hoặc mất WiFi, cùng chính sách bảo hành chính hãng 12 tháng.</p>
 
       <figure class="article-figure">
-        <img src="/infographic-quy-trinh-lap-dat-nha-rieng-2026.webp" alt="Quy trình 4 bước khảo sát và lắp đặt tủ gửi đồ thông minh nhà riêng, biệt thự ADELA trong 2 giờ" width="1280" height="720" loading="lazy">
+        <img src="/infographic-quy-trinh-lap-dat-nha-rieng-2026.webp" alt="Quy trình 4 bước khảo sát và lắp đặt tủ gửi đồ thông minh nhà riêng, biệt thự ADELA trong 2 giờ" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>Quy trình 4 bước trọn gói từ khảo sát miễn phí tại Hà Nội và TP. HCM đến bàn giao, bảo hành 12 tháng.</span>
           <span>ADELA Atelier · Price Guide 2026</span>
