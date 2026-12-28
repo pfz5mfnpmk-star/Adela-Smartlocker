@@ -29,15 +29,29 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
   <link rel="stylesheet" href="/atelier-pages.css">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-9XP716KVBM');
+    (function(){
+      var loaded = false;
+      function loadGA(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9XP716KVBM';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','scroll','keydown'].forEach(function(ev){
+        window.addEventListener(ev, loadGA, {once:true, passive:true});
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGA, 3000); }, {once:true});
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -286,7 +300,7 @@
       <p>Kế thừa công nghệ khóa điện tử ổn định từ hệ sinh thái <a href="https://adela.com.vn/" target="_blank" rel="noopener noreferrer">tủ giao nhận thông minh ADELA</a>, việc áp dụng quy ước bốn bước dưới đây biến khu vực cổng nhà trở thành ranh giới an toàn tuyệt đối cho cả gia đình:</p>
 
       <figure class="article-figure">
-        <img src="/infographic-quy-trinh-chong-lua-dao-shipper-2026.webp" alt="Infographic 4 bước chặn lừa đảo giả shipper COD trên ADELA Private Locker cho gia đình đa thế hệ" width="1280" height="720" loading="lazy">
+        <img src="/infographic-quy-trinh-chong-lua-dao-shipper-2026.webp" alt="Infographic 4 bước chặn lừa đảo giả shipper COD trên ADELA Private Locker cho gia đình đa thế hệ" width="1280" height="720" loading="lazy" decoding="async">
         <figcaption>
           <span>Quy trình 4 bước tách bạch hoàn toàn khâu xác thực đơn của bố mẹ khỏi không gian sinh hoạt của ông bà và trẻ nhỏ.</span>
           <span>ADELA Atelier · Safety Guide 2026</span>
