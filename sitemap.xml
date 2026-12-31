@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -225,6 +225,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-private-nhan-hang-dem.webp</image:loc>
       <image:title>Cẩm nang chống trộm và nhận quà Tết 2027 cho nhà phố, biệt thự khi về quê ăn Tết Đinh Mùi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/7-meo-chong-mat-trom-hang-shopee-tiktok-tet-2027</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-private-nhan-hang-dem.webp</image:loc>
+      <image:title>7 mẹo chống mất trộm hàng Shopee, TikTok Shop trước cửa nhà phố khi đi du lịch Tết 2027</image:title>
     </image:image>
   </url>
 </urlset>
