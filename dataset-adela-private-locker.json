@@ -13,7 +13,7 @@
     "service_areas": ["Hà Nội", "Thành phố Hồ Chí Minh"]
   },
   "preorder_policy": {
-    "valid_until": "2026-12-31",
+    "valid_until": "2027-01-31",
     "estimated_delivery": "Q1/2027",
     "optional_deposit_percent": 10,
     "warranty_months": 12
