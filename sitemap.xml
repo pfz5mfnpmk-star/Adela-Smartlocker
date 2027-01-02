@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://private.adela.com.vn/tin-tuc</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -245,6 +245,16 @@
     <image:image>
       <image:loc>https://private.adela.com.vn/adela-private-hero-biet-thu.webp</image:loc>
       <image:title>Lịch giao hàng Tết Đinh Mùi 2027 và cách nhận bưu phẩm, quà biếu an toàn với tủ thông minh ADELA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://private.adela.com.vn/hom-thu-nhan-hang-bao-mat-can-ho-nha-pho-dip-tet-2027</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://private.adela.com.vn/adela-mailbox-locker-can-ho.webp</image:loc>
+      <image:title>Hòm thư thông minh và tủ nhận hàng bảo mật ADELA cho căn hộ, văn phòng riêng và nhà phố dịp Tết 2027</image:title>
     </image:image>
   </url>
 </urlset>
